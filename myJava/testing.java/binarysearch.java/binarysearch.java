@@ -2,7 +2,7 @@ class binary{
 
     public boolean BinaryS(int target){
 
-        int[] array={2,6,8,9,7,10};
+        int[] array={2,3,8,9,7,10};
         boolean rev=true,isHere=false;int size=0,n=0;
         while (rev){
             if(array.length%2==0){
