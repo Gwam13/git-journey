@@ -23,12 +23,6 @@ class binary{
                 size=array.length;
             }
             }
-            
-
-
-
-
-
         }
 
         return  isHere;
