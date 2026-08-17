@@ -1,37 +1,30 @@
 class binary{
 
-    public boolean BinaryS(int target){
+    public boolean BinaryS(int[] array,int target,int n){
 
-        int[] array={2,3,8,9,7,10};
-        boolean rev=true,isHere=false;int size=0,n=0;
-        while (rev){
-            if(array.length%2==0){
-                size=array.length/2;
+        int low =1,high=n;
+       
+        while (low<=high){
+            int mid=(low+high)/2;
+            if(target==array[mid]){
+                return true;
+            }else if(target<array[mid]){
+                high=mid-1;                
             }else{
-                size=array.length/2;
-                
+                low=mid+1;
             }
-            while (n<size){
-                    if(target==array[n]){
-                        rev=false;
-                        isHere=true;
-                    }
-               
-                    n++;
-                if(n>=size){
-                n=size;
-                size=array.length;
-            }
-            }
-        }
+        } 
 
-        return  isHere;
+        return  false;
     }
 
 
     public static void main(String [] args){
         binary bin = new binary();
-        System.out.println(bin.BinaryS(7));
+        int[] array={2,3,8,9,7,10};
+        int aim=7,sizes =array.length;
+        
+        System.out.println(bin.BinaryS(array,aim,sizes));
 
     }
 
